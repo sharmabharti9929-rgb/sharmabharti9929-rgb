@@ -13,12 +13,25 @@
 ### 👩‍💻 About Me
 
 - 🎓 Computer Science Engineering Student
-- 🤖 Interested in Artificial Intelligence & Machine Learning
-- 💻 Exploring Data Science and Web Development
-- 🌱 Currently improving my programming and development skills
-- 🚀 Love learning and building practical projects
+- 💻 Interested in Backend Development and Software Engineering.
+- 🐍 Exploring Python, Flask and server-side development.
+- 🗄️ Interested in Database Management, API Development and Backend Architecture.
+- 🤖 Passionate about Artificial Intelligence, Machine Learning and Data Analytics.
+- 🌱 Constantly learning new technologies and building practical applications.
+- 🚀 Enjoy turning ideas into functional projects and exploring how things work behind the scenes.
 
 ---
+
+### ⚙️ What I'm Interested In
+
+- **Backend Development:** Building application logic and working with server-side technologies.
+- **API Development:** Understanding how frontend and backend communicate.
+- **Database Management:** Working with databases, queries and data handling.
+- **Machine Learning:** Exploring predictive models and recommendation systems.
+- **Problem Solving:** Improving logical thinking and writing efficient code.
+
+---
+
 
 ### 🛠️ Tech Stack
 
@@ -28,15 +41,22 @@
 
 ---
 
-### 📊 GitHub Statistics
+### 🚀 Projects & Exploration
 
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=sharmabharti9929-rgb&show_icons=true&theme=tokyonight" />
-</p>
+**🎬 Movie Recommendation System**
+- Exploring recommendation algorithms and personalized movie suggestions.
+- Working with Python, Flask and Machine Learning.
+- Focused on connecting recommendation logic with a web application.
 
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sharmabharti9929-rgb&layout=compact&theme=tokyonight" />
-</p>
+**💻 Backend Development**
+- Exploring server-side programming using Python and Flask.
+- Learning how APIs, databases and application logic work together.
+
+**📊 Data Analysis & Machine Learning**
+- Exploring data preprocessing, analysis and machine learning techniques.
+- Interested in extracting meaningful insights from data.
+
+
 
 ---
 
