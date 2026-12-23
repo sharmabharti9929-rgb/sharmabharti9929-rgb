@@ -36,7 +36,7 @@
 ### 🛠️ Tech Stack
 
 <p align="left">
-<img src="https://skillicons.dev/icons?i=python,cpp,html,css,js,angular,mysql,git,github,vscode" />
+<img src="https://skillicons.dev/icons?i=python,cpp,html,css,js,angular,mysql,git,github,vscode,numpy,pandas,matplotlib,pytorch.tensorflow" />
 </p>
 
 ---
